@@ -176,7 +176,7 @@ def ticker_types(refresh_days=7):
     if meta.get("_ts") and (time.time() - meta["_ts"]) < refresh_days * 86400:
         return meta["data"]
     data = {}
-    for typ in ("CS", "ADRC", "ETF"):
+    for typ in ("CS", "ADRC", "ETF", "ETV"):
         for x in mget_all("/v3/reference/tickers", {"market": "stocks", "type": typ, "active": "true", "limit": 1000}):
             data[x["ticker"]] = {"name": x.get("name", ""), "type": typ}
         log_("tickers", typ, len(data))
@@ -237,6 +237,9 @@ def iv_for_days(t, days, closes):
             "expiration_date.lte": fri.isoformat(),
             "strike_price.gte": round(min(Ss) * 0.85, 2), "strike_price.lte": round(max(Ss) * 1.15, 2),
             "limit": 1000})
+        # standard contracts only: root == underlying (adjusted ones after splits/spin-offs are e.g. O:FDX1...)
+        root = "O:" + t.replace(".", "")
+        cs = [c for c in cs if c["ticker"].startswith(root) and c["ticker"][len(root)].isdigit()]
         if not cs: continue
         exp_ = max(c["expiration_date"] for c in cs)
         cs = [c for c in cs if c["expiration_date"] == exp_]
@@ -269,8 +272,8 @@ def iv_for_days(t, days, closes):
 
 
 def update_history(universe, g):
-    hist = jload("iv_history.json", {})          # {ticker: {date: iv}}
-    tried = jload("iv_tried.json", {})           # {ticker: {date: n_attempts}} for days with no data
+    hist = jload("iv_history_v2.json", {})          # {ticker: {date: iv}}
+    tried = jload("iv_tried_v2.json", {})           # {ticker: {date: n_attempts}} for days with no data
     days = sorted(g)[-KEEP_DAYS:]
     recent = set(days[-5:])
 
@@ -303,7 +306,7 @@ def update_history(universe, g):
                     hist.setdefault(t, {})[d] = v
             done += 1
             if done % 25 == 0:
-                log_("IV done", done, "/", len(jobs)); jsave("iv_history.json", hist); jsave("iv_tried.json", tried)
+                log_("IV done", done, "/", len(jobs)); jsave("iv_history_v2.json", hist); jsave("iv_tried_v2.json", tried)
             if out_of_time():
                 log_("time budget reached - saving partial progress")
                 for x in futs: x.cancel()
@@ -311,12 +314,25 @@ def update_history(universe, g):
     keep = set(days)
     hist = {t: {d: v for d, v in h.items() if d in keep} for t, h in hist.items()}
     tried = {t: {d: n for d, n in h.items() if d in keep} for t, h in tried.items()}
-    jsave("iv_history.json", hist); jsave("iv_tried.json", tried)
+    jsave("iv_history_v2.json", hist); jsave("iv_tried_v2.json", tried)
     return hist
+
+
+def despike(series, k=2.5, w=5):
+    """drop single-day prints far above both neighbours' median (bad trades, corporate actions)."""
+    out = []
+    for i, (d, v) in enumerate(series):
+        nb = [x for _, x in series[max(0, i - w):i] + series[i + 1:i + 1 + w]]
+        if len(nb) >= 4:
+            m = sorted(nb)[len(nb) // 2]
+            if v > k * m or v < m / k: continue
+        out.append((d, v))
+    return out
 
 
 def ivp(series):
     """series: list of (date, iv) sorted. -> (iv_last, ivp, n_obs) using the previous LOOKBACK obs."""
+    series = despike(series)
     if not series: return None, None, 0
     last = series[-1][1]
     w = [v for _, v in series[-LOOKBACK - 1:-1]]
@@ -338,12 +354,12 @@ def profiles(universe, types):
             import yfinance as yf
         except ImportError:
             yf = None
-        for i, t in enumerate(stale[:400]):
+        for i, t in enumerate(stale):
             p = {"_ts": time.time()}
             if yf:
                 try:
                     info = yf.Ticker(t.replace(".", "-")).info or {}
-                    if types.get(t, {}).get("type") == "ETF":
+                    if types.get(t, {}).get("type") in ("ETF", "ETV"):
                         p["sector"] = "ETF"; p["industry"] = info.get("category") or ""
                     else:
                         p["sector"] = info.get("sector") or ""; p["industry"] = info.get("industry") or ""
@@ -361,15 +377,18 @@ def nasdaq_earnings(days_ahead=110):
     """{ticker: (date, time)} from the Nasdaq earnings calendar for the coming days."""
     out = {}
     today = dt.date.today()
+    fails = 0
     for i in range(0, days_ahead):
+        if fails >= 3 and not out:
+            log_("nasdaq calendar unreachable from this runner - using Yahoo only"); break
         d = today + dt.timedelta(days=i)
         if d.weekday() >= 5: continue
         try:
             req = urllib.request.Request("https://api.nasdaq.com/api/calendar/earnings?date=" + d.isoformat(), headers=UA)
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=12) as r:
                 rows = ((json.load(r).get("data") or {}).get("rows")) or []
         except Exception as e:
-            log_("nasdaq", d, str(e)[:60]); continue
+            fails += 1; log_("nasdaq", d, str(e)[:60]); continue
         for x in rows:
             s = (x.get("symbol") or "").strip().upper()
             if s and s not in out:
@@ -396,12 +415,14 @@ def earnings(universe, types):
     nas = nasdaq_earnings()
     today = dt.date.today().isoformat()
     for t in universe:
-        if types.get(t, {}).get("type") == "ETF": continue
+        if types.get(t, {}).get("type") in ("ETF", "ETV"): continue
         if t in nas:
-            cache[t] = {"date": nas[t][0], "time": nas[t][1], "src": "nasdaq"}
-        elif not cache.get(t) or cache[t].get("date", "") < today:
+            cache[t] = {"date": nas[t][0], "time": nas[t][1], "src": "nasdaq", "_ts": time.time()}
+        elif (not cache.get(t) or cache[t].get("date", "") < today
+              or time.time() - cache[t].get("_ts", 0) > 3 * 86400) and not out_of_time():
             y = yahoo_earnings(t)
-            cache[t] = {"date": y[0], "time": "", "src": "yahoo"} if y else {"date": "", "time": "", "src": ""}
+            cache[t] = ({"date": y[0], "time": "", "src": "yahoo", "_ts": time.time()} if y
+                        else {"date": "", "time": "", "src": "", "_ts": time.time()})
             time.sleep(0.3)
     jsave("earnings.json", cache)
     return cache
@@ -428,7 +449,7 @@ def main():
         sec = pr.get("sector") or ""
         days_to = (dt.date.fromisoformat(e["date"]) - today).days if e.get("date") else None
         rows.append({
-            "t": t, "name": types.get(t, {}).get("name", ""), "type": "ETF" if types.get(t, {}).get("type") == "ETF" else "STK",
+            "t": t, "name": types.get(t, {}).get("name", ""), "type": "ETF" if types.get(t, {}).get("type") in ("ETF", "ETV") else "STK",
             "sector": sec, "sector_he": "תעודת סל" if sec == "ETF" else SECTOR_HE.get(sec, sec),
             "industry": pr.get("industry") or "", "price": round(g[last_day][t][0], 2),
             "avg_vol": int(sum(g[d].get(t, [0, 0])[1] for d in sorted(g)[-VOL_WINDOW:]) / VOL_WINDOW),
