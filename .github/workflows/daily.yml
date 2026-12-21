@@ -1,0 +1,33 @@
+name: daily-ivp
+on:
+  schedule:
+    - cron: "20 23 * * 1-5"   # 23:20 UTC, after the US close (01:20 Israel)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: daily-ivp
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance
+      - name: Update IVP data
+        env:
+          MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
+          TIME_BUDGET_MIN: "300"
+        run: python ivp/update.py
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name "alpha-ivp-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "data $(date -u +%F)"
+          git push
