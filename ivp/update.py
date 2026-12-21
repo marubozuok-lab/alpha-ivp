@@ -29,6 +29,7 @@ VOL_WINDOW = 20
 LOOKBACK = 252            # IVP window (trading days)
 KEEP_DAYS = 280           # history kept per ticker
 MIN_OBS = 126             # IVP shown as partial below this many observations
+MIN_SHOW = 60             # below this many observations IVP is not shown at all (too little history)
 TARGET_DTE = 30
 TIME_BUDGET_MIN = float(os.environ.get("TIME_BUDGET_MIN", "300"))
 T0 = time.time()
@@ -451,6 +452,7 @@ def main():
         ser = sorted(hist.get(t, {}).items())
         if not ser: continue                      # no listed options / no data
         iv, p, n = ivp(ser)
+        if n < MIN_SHOW: p = None
         if iv and iv > 1.5:                       # >150% IV30 on a $50+ liquid name = data problem (e.g. FDX after the spin-off)
             log_("suspect IV hidden", t, round(iv * 100)); iv, p = None, None
         pr = prof.get(t, {}); e = earn.get(t, {})
