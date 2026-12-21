@@ -221,7 +221,7 @@ def option_daily(occ, d0, d1):
     out = {}
     for x in r.get("results") or []:
         day = dt.datetime.fromtimestamp(x["t"] / 1000, dt.timezone.utc).date().isoformat()
-        out[day] = x["c"]
+        out[day] = (x["c"], x.get("vw") or x["c"], x.get("v", 0))
     return out
 
 
@@ -250,7 +250,7 @@ def iv_for_days(t, days, closes):
         for c in cs:
             by_k.setdefault(float(c["strike_price"]), c["ticker"])
         ks = sorted(by_k)
-        pick = {d: sorted(ks, key=lambda k: abs(k - closes[d]))[:2] for d in ds if closes.get(d)}
+        pick = {d: sorted(ks, key=lambda k: abs(k - closes[d]))[:3] for d in ds if closes.get(d)}
         need = sorted({k for v in pick.values() for k in v})
         bars = {}
         for k in need:
@@ -260,23 +260,26 @@ def iv_for_days(t, days, closes):
             bars[(k, "P")] = option_daily(put_occ, ds[0], ds[-1])
         e = dt.date.fromisoformat(exp_)
         for d, kk in pick.items():
-            S = closes[d]; day = dt.date.fromisoformat(d)
+            day = dt.date.fromisoformat(d)
             T = ((e - day).days) / 365.0; r = rate(day)
+            if T <= 0: continue
+            vals = []
             for k in kk:
-                vs = []
-                for cp in "CP":
-                    p = bars[(k, cp)].get(d)
-                    if p:
-                        v = implied(p, S, k, T, r, cp)
-                        if v and 0.02 < v < 4: vs.append(v)
-                if vs:
-                    res[d] = round(sum(vs) / len(vs), 5); break
+                c, p = bars[(k, "C")].get(d), bars[(k, "P")].get(d)
+                if not (c and p): continue
+                # same-day VWAPs of the call and the put -> parity-implied spot (time-aligned, dividend-adjusted)
+                F = c[1] - p[1] + k * exp(-r * T)
+                if not (0.7 * closes[d] < F < 1.3 * closes[d]): continue
+                v = implied(c[1], F, k, T, r, "C")
+                if v and 0.02 < v < 4: vals.append(v)
+            if vals:
+                vals.sort(); res[d] = round(vals[len(vals) // 2], 5)
     return res
 
 
 def update_history(universe, g):
-    hist = jload("iv_history_v2.json", {})          # {ticker: {date: iv}}
-    tried = jload("iv_tried_v2.json", {})           # {ticker: {date: n_attempts}} for days with no data
+    hist = jload("iv_history_v3.json", {})          # {ticker: {date: iv}}
+    tried = jload("iv_tried_v3.json", {})           # {ticker: {date: n_attempts}} for days with no data
     days = sorted(g)[-KEEP_DAYS:]
     recent = set(days[-5:])
 
@@ -309,7 +312,7 @@ def update_history(universe, g):
                     hist.setdefault(t, {})[d] = v
             done += 1
             if done % 25 == 0:
-                log_("IV done", done, "/", len(jobs)); jsave("iv_history_v2.json", hist); jsave("iv_tried_v2.json", tried)
+                log_("IV done", done, "/", len(jobs)); jsave("iv_history_v3.json", hist); jsave("iv_tried_v3.json", tried)
             if out_of_time():
                 log_("time budget reached - saving partial progress")
                 for x in futs: x.cancel()
@@ -317,7 +320,7 @@ def update_history(universe, g):
     keep = set(days)
     hist = {t: {d: v for d, v in h.items() if d in keep} for t, h in hist.items()}
     tried = {t: {d: n for d, n in h.items() if d in keep} for t, h in tried.items()}
-    jsave("iv_history_v2.json", hist); jsave("iv_tried_v2.json", tried)
+    jsave("iv_history_v3.json", hist); jsave("iv_tried_v3.json", tried)
     return hist
 
 
@@ -466,7 +469,7 @@ def main():
         "updated_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "market_date": last_day,
         "rules": {"min_price": MIN_PRICE, "min_avg_vol": MIN_AVG_VOL, "vol_window": VOL_WINDOW,
-                  "ivp_lookback": LOOKBACK, "iv": "ATM IV30, monthly expiry closest to 30 DTE, avg call+put"},
+                  "ivp_lookback": LOOKBACK, "iv": "ATM IV30, monthly expiry closest to 30 DTE, median over 3 nearest strikes, put-call parity on same-day option VWAPs"},
         "complete": not out_of_time(),
         "rows": sorted(rows, key=lambda r: r["t"]),
     }
