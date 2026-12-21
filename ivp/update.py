@@ -175,14 +175,15 @@ def update_grouped(trading_days_needed=KEEP_DAYS + VOL_WINDOW):
 def ticker_types(refresh_days=7):
     """{ticker: {"name":..,"type":"CS"|"ADRC"|"ETF"}} from Massive reference, refreshed weekly."""
     meta = jload("tickers.json", {})
-    if meta.get("_ts") and (time.time() - meta["_ts"]) < refresh_days * 86400:
+    TYPES = ["CS", "ADRC", "ETF", "ETV"]
+    if meta.get("_ts") and meta.get("types") == TYPES and (time.time() - meta["_ts"]) < refresh_days * 86400:
         return meta["data"]
     data = {}
-    for typ in ("CS", "ADRC", "ETF", "ETV"):
+    for typ in TYPES:
         for x in mget_all("/v3/reference/tickers", {"market": "stocks", "type": typ, "active": "true", "limit": 1000}):
             data[x["ticker"]] = {"name": x.get("name", ""), "type": typ}
         log_("tickers", typ, len(data))
-    jsave("tickers.json", {"_ts": time.time(), "data": data})
+    jsave("tickers.json", {"_ts": time.time(), "types": TYPES, "data": data})
     return data
 
 
@@ -447,6 +448,8 @@ def main():
         ser = sorted(hist.get(t, {}).items())
         if not ser: continue                      # no listed options / no data
         iv, p, n = ivp(ser)
+        if iv and iv > 1.5:                       # >150% IV30 on a $50+ liquid name = data problem (e.g. FDX after the spin-off)
+            log_("suspect IV hidden", t, round(iv * 100)); iv, p = None, None
         pr = prof.get(t, {}); e = earn.get(t, {})
         sec = pr.get("sector") or ""
         days_to = (dt.date.fromisoformat(e["date"]) - today).days if e.get("date") else None
