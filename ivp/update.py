@@ -152,6 +152,8 @@ def update_grouped(trading_days_needed=KEEP_DAYS + VOL_WINDOW):
         k = d.isoformat()
         if k in g:
             found += 1
+        elif d == today and dt.datetime.now(dt.timezone.utc).hour < 22:
+            pass                                          # US session not closed yet: never store a partial day
         elif d.weekday() < 5 and k not in tried:
             r = mget("/v2/aggs/grouped/locale/us/market/stocks/%s" % k, {"adjusted": "false"})
             rows = r.get("results") or []
