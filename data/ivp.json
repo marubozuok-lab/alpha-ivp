@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-25T03:20Z",
+ "updated_utc": "2026-12-26T03:10Z",
  "market_date": "2026-12-24",
  "rules": {
   "min_price": 50.0,
@@ -26,7 +26,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "AAON",
@@ -44,7 +44,7 @@
    "partial": true,
    "earn": "2027-03-01",
    "earn_time": "",
-   "days_to_earn": 66
+   "days_to_earn": 65
   },
   {
    "t": "AAPL",
@@ -62,7 +62,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "ABBV",
@@ -80,7 +80,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "ABNB",
@@ -98,7 +98,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "ABT",
@@ -116,7 +116,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "ABVX",
@@ -134,7 +134,7 @@
    "partial": false,
    "earn": "2027-03-22",
    "earn_time": "",
-   "days_to_earn": 87
+   "days_to_earn": 86
   },
   {
    "t": "ACGL",
@@ -152,7 +152,7 @@
    "partial": false,
    "earn": "2027-02-08",
    "earn_time": "",
-   "days_to_earn": 45
+   "days_to_earn": 44
   },
   {
    "t": "ACM",
@@ -170,7 +170,7 @@
    "partial": false,
    "earn": "2027-02-08",
    "earn_time": "",
-   "days_to_earn": 45
+   "days_to_earn": 44
   },
   {
    "t": "ACN",
@@ -188,7 +188,7 @@
    "partial": false,
    "earn": "2027-03-18",
    "earn_time": "",
-   "days_to_earn": 83
+   "days_to_earn": 82
   },
   {
    "t": "ACWI",
@@ -242,7 +242,7 @@
    "partial": false,
    "earn": "2027-03-11",
    "earn_time": "",
-   "days_to_earn": 76
+   "days_to_earn": 75
   },
   {
    "t": "ADC",
@@ -260,7 +260,7 @@
    "partial": true,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "ADI",
@@ -278,7 +278,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "ADM",
@@ -296,7 +296,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "ADP",
@@ -314,7 +314,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "ADSK",
@@ -332,7 +332,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "AEE",
@@ -350,7 +350,7 @@
    "partial": true,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "AEHR",
@@ -368,7 +368,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "AEM",
@@ -386,7 +386,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "AEP",
@@ -404,7 +404,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "AER",
@@ -422,7 +422,7 @@
    "partial": false,
    "earn": "2027-02-05",
    "earn_time": "",
-   "days_to_earn": 42
+   "days_to_earn": 41
   },
   {
    "t": "AFL",
@@ -440,7 +440,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "AFRM",
@@ -458,7 +458,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "AGG",
@@ -494,7 +494,7 @@
    "partial": true,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "AIG",
@@ -512,7 +512,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "AIQ",
@@ -548,7 +548,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "AKAM",
@@ -566,7 +566,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "ALAB",
@@ -584,7 +584,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "ALB",
@@ -602,7 +602,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "ALC",
@@ -620,7 +620,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "ALKS",
@@ -638,7 +638,7 @@
    "partial": true,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "ALL",
@@ -656,7 +656,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "ALNY",
@@ -674,7 +674,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "AMAT",
@@ -692,7 +692,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "AMD",
@@ -710,7 +710,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "AME",
@@ -728,7 +728,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "AMGN",
@@ -746,7 +746,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "AMLP",
@@ -782,7 +782,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "AMZN",
@@ -800,7 +800,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "ANET",
@@ -818,7 +818,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "ANF",
@@ -836,7 +836,7 @@
    "partial": false,
    "earn": "2027-03-03",
    "earn_time": "",
-   "days_to_earn": 68
+   "days_to_earn": 67
   },
   {
    "t": "ANT",
@@ -872,7 +872,7 @@
    "partial": false,
    "earn": "2027-01-29",
    "earn_time": "",
-   "days_to_earn": 35
+   "days_to_earn": 34
   },
   {
    "t": "AOS",
@@ -890,7 +890,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "APD",
@@ -908,7 +908,7 @@
    "partial": false,
    "earn": "2027-01-29",
    "earn_time": "",
-   "days_to_earn": 35
+   "days_to_earn": 34
   },
   {
    "t": "APH",
@@ -926,7 +926,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "APO",
@@ -944,7 +944,7 @@
    "partial": false,
    "earn": "2027-02-08",
    "earn_time": "",
-   "days_to_earn": 45
+   "days_to_earn": 44
   },
   {
    "t": "APP",
@@ -962,7 +962,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "ARES",
@@ -980,7 +980,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "ARKK",
@@ -1016,7 +1016,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "ARMK",
@@ -1034,7 +1034,7 @@
    "partial": true,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "ARXS",
@@ -1052,7 +1052,7 @@
    "partial": true,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "ASH",
@@ -1070,7 +1070,7 @@
    "partial": true,
    "earn": "2027-02-01",
    "earn_time": "",
-   "days_to_earn": 38
+   "days_to_earn": 37
   },
   {
    "t": "ASML",
@@ -1088,7 +1088,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "ASO",
@@ -1106,7 +1106,7 @@
    "partial": false,
    "earn": "2027-03-16",
    "earn_time": "",
-   "days_to_earn": 81
+   "days_to_earn": 80
   },
   {
    "t": "ATI",
@@ -1124,7 +1124,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "ATO",
@@ -1142,7 +1142,7 @@
    "partial": true,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "AU",
@@ -1160,7 +1160,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "AVAV",
@@ -1178,7 +1178,7 @@
    "partial": false,
    "earn": "2027-03-02",
    "earn_time": "",
-   "days_to_earn": 67
+   "days_to_earn": 66
   },
   {
    "t": "AVEM",
@@ -1214,7 +1214,7 @@
    "partial": false,
    "earn": "2027-03-03",
    "earn_time": "",
-   "days_to_earn": 68
+   "days_to_earn": 67
   },
   {
    "t": "AVLV",
@@ -1250,7 +1250,7 @@
    "partial": true,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "AVUV",
@@ -1286,7 +1286,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "AXGN",
@@ -1304,7 +1304,7 @@
    "partial": true,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "AXON",
@@ -1322,7 +1322,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "AXP",
@@ -1340,7 +1340,7 @@
    "partial": false,
    "earn": "2027-01-29",
    "earn_time": "",
-   "days_to_earn": 35
+   "days_to_earn": 34
   },
   {
    "t": "AZN",
@@ -1358,7 +1358,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "BA",
@@ -1376,7 +1376,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "BABA",
@@ -1394,7 +1394,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "BAH",
@@ -1412,7 +1412,7 @@
    "partial": false,
    "earn": "2027-01-29",
    "earn_time": "",
-   "days_to_earn": 35
+   "days_to_earn": 34
   },
   {
    "t": "BALL",
@@ -1430,7 +1430,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "BAM",
@@ -1448,7 +1448,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "BBIO",
@@ -1466,7 +1466,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "BBJP",
@@ -1502,7 +1502,7 @@
    "partial": false,
    "earn": "2027-03-02",
    "earn_time": "",
-   "days_to_earn": 67
+   "days_to_earn": 66
   },
   {
    "t": "BDX",
@@ -1520,7 +1520,7 @@
    "partial": true,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "BE",
@@ -1538,7 +1538,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "BG",
@@ -1556,7 +1556,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "BHP",
@@ -1574,7 +1574,7 @@
    "partial": false,
    "earn": "2027-02-15",
    "earn_time": "",
-   "days_to_earn": 52
+   "days_to_earn": 51
   },
   {
    "t": "BIDU",
@@ -1592,7 +1592,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "BIIB",
@@ -1610,7 +1610,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "BIL",
@@ -1646,7 +1646,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "BIP",
@@ -1664,7 +1664,7 @@
    "partial": true,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "BIV",
@@ -1700,7 +1700,7 @@
    "partial": false,
    "earn": "2027-03-04",
    "earn_time": "",
-   "days_to_earn": 69
+   "days_to_earn": 68
   },
   {
    "t": "BKNG",
@@ -1718,7 +1718,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "BMRN",
@@ -1736,7 +1736,7 @@
    "partial": false,
    "earn": "2027-02-22",
    "earn_time": "",
-   "days_to_earn": 59
+   "days_to_earn": 58
   },
   {
    "t": "BMY",
@@ -1754,7 +1754,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "BND",
@@ -1790,7 +1790,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "BNTX",
@@ -1808,7 +1808,7 @@
    "partial": false,
    "earn": "2027-03-02",
    "earn_time": "",
-   "days_to_earn": 67
+   "days_to_earn": 66
   },
   {
    "t": "BNY",
@@ -1826,7 +1826,7 @@
    "partial": false,
    "earn": "2027-01-15",
    "earn_time": "",
-   "days_to_earn": 21
+   "days_to_earn": 20
   },
   {
    "t": "BOND",
@@ -1880,7 +1880,7 @@
    "partial": true,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "BRK.B",
@@ -1898,7 +1898,7 @@
    "partial": false,
    "earn": "2027-03-01",
    "earn_time": "",
-   "days_to_earn": 66
+   "days_to_earn": 65
   },
   {
    "t": "BRKR",
@@ -1916,7 +1916,7 @@
    "partial": true,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "BRO",
@@ -1934,7 +1934,7 @@
    "partial": false,
    "earn": "2027-01-25",
    "earn_time": "",
-   "days_to_earn": 31
+   "days_to_earn": 30
   },
   {
    "t": "BSV",
@@ -1970,7 +1970,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "BTSG",
@@ -1988,7 +1988,7 @@
    "partial": false,
    "earn": "2027-02-26",
    "earn_time": "",
-   "days_to_earn": 63
+   "days_to_earn": 62
   },
   {
    "t": "BUD",
@@ -2006,7 +2006,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "BUG",
@@ -2042,7 +2042,7 @@
    "partial": false,
    "earn": "2027-03-04",
    "earn_time": "",
-   "days_to_earn": 69
+   "days_to_earn": 68
   },
   {
    "t": "BWA",
@@ -2060,7 +2060,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "BWXT",
@@ -2078,7 +2078,7 @@
    "partial": false,
    "earn": "2027-02-22",
    "earn_time": "",
-   "days_to_earn": 59
+   "days_to_earn": 58
   },
   {
    "t": "BX",
@@ -2096,7 +2096,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "BXP",
@@ -2114,7 +2114,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "C",
@@ -2132,7 +2132,7 @@
    "partial": false,
    "earn": "2027-01-14",
    "earn_time": "",
-   "days_to_earn": 20
+   "days_to_earn": 19
   },
   {
    "t": "CAH",
@@ -2150,7 +2150,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "CAKE",
@@ -2168,7 +2168,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "CARR",
@@ -2186,7 +2186,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "CART",
@@ -2204,7 +2204,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "CAT",
@@ -2222,7 +2222,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "CAVA",
@@ -2240,7 +2240,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "CB",
@@ -2258,7 +2258,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "CBRE",
@@ -2276,7 +2276,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "CBRS",
@@ -2294,7 +2294,7 @@
    "partial": false,
    "earn": "2027-03-18",
    "earn_time": "",
-   "days_to_earn": 83
+   "days_to_earn": 82
   },
   {
    "t": "CCEP",
@@ -2312,7 +2312,7 @@
    "partial": true,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "CCI",
@@ -2330,7 +2330,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "CCJ",
@@ -2348,7 +2348,7 @@
    "partial": false,
    "earn": "2027-02-12",
    "earn_time": "",
-   "days_to_earn": 49
+   "days_to_earn": 48
   },
   {
    "t": "CDNA",
@@ -2366,7 +2366,7 @@
    "partial": true,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "CDNS",
@@ -2384,7 +2384,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "CDW",
@@ -2402,7 +2402,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "CEG",
@@ -2420,7 +2420,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "CF",
@@ -2438,7 +2438,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "CFG",
@@ -2456,7 +2456,7 @@
    "partial": false,
    "earn": "2027-01-15",
    "earn_time": "",
-   "days_to_earn": 21
+   "days_to_earn": 20
   },
   {
    "t": "CHD",
@@ -2474,7 +2474,7 @@
    "partial": false,
    "earn": "2027-01-29",
    "earn_time": "",
-   "days_to_earn": 35
+   "days_to_earn": 34
   },
   {
    "t": "CHDN",
@@ -2492,7 +2492,7 @@
    "partial": true,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "CHKP",
@@ -2510,7 +2510,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "CHRW",
@@ -2528,7 +2528,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "CHTR",
@@ -2546,7 +2546,7 @@
    "partial": false,
    "earn": "2027-01-29",
    "earn_time": "",
-   "days_to_earn": 35
+   "days_to_earn": 34
   },
   {
    "t": "CI",
@@ -2564,7 +2564,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "CIBR",
@@ -2600,7 +2600,7 @@
    "partial": false,
    "earn": "2027-03-11",
    "earn_time": "",
-   "days_to_earn": 76
+   "days_to_earn": 75
   },
   {
    "t": "CL",
@@ -2618,7 +2618,7 @@
    "partial": false,
    "earn": "2027-01-29",
    "earn_time": "",
-   "days_to_earn": 35
+   "days_to_earn": 34
   },
   {
    "t": "CLS",
@@ -2636,7 +2636,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "CLX",
@@ -2654,7 +2654,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "CM",
@@ -2672,7 +2672,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "CMC",
@@ -2690,7 +2690,7 @@
    "partial": false,
    "earn": "2027-01-07",
    "earn_time": "",
-   "days_to_earn": 13
+   "days_to_earn": 12
   },
   {
    "t": "CME",
@@ -2708,7 +2708,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "CMI",
@@ -2726,7 +2726,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "CMS",
@@ -2744,7 +2744,7 @@
    "partial": true,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "CNC",
@@ -2762,7 +2762,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "CNI",
@@ -2780,7 +2780,7 @@
    "partial": false,
    "earn": "2027-01-29",
    "earn_time": "",
-   "days_to_earn": 35
+   "days_to_earn": 34
   },
   {
    "t": "COCO",
@@ -2798,7 +2798,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "COF",
@@ -2816,7 +2816,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "COHR",
@@ -2834,7 +2834,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "COIN",
@@ -2852,7 +2852,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "COO",
@@ -2870,7 +2870,7 @@
    "partial": false,
    "earn": "2027-03-11",
    "earn_time": "",
-   "days_to_earn": 76
+   "days_to_earn": 75
   },
   {
    "t": "COP",
@@ -2888,7 +2888,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "COPX",
@@ -2924,7 +2924,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "CORT",
@@ -2942,7 +2942,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "COST",
@@ -2960,7 +2960,7 @@
    "partial": false,
    "earn": "2027-03-04",
    "earn_time": "",
-   "days_to_earn": 69
+   "days_to_earn": 68
   },
   {
    "t": "CP",
@@ -2978,7 +2978,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "CPT",
@@ -2996,7 +2996,7 @@
    "partial": true,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "CRDO",
@@ -3014,7 +3014,7 @@
    "partial": false,
    "earn": "2027-03-03",
    "earn_time": "",
-   "days_to_earn": 68
+   "days_to_earn": 67
   },
   {
    "t": "CRH",
@@ -3032,7 +3032,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "CRM",
@@ -3050,7 +3050,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "CROX",
@@ -3068,7 +3068,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "CRWD",
@@ -3086,7 +3086,7 @@
    "partial": false,
    "earn": "2027-03-02",
    "earn_time": "",
-   "days_to_earn": 67
+   "days_to_earn": 66
   },
   {
    "t": "CRWV",
@@ -3104,7 +3104,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "CSCO",
@@ -3122,7 +3122,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "CTAS",
@@ -3140,7 +3140,7 @@
    "partial": false,
    "earn": "2027-03-24",
    "earn_time": "",
-   "days_to_earn": 89
+   "days_to_earn": 88
   },
   {
    "t": "CTSH",
@@ -3158,7 +3158,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "CVNA",
@@ -3176,7 +3176,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "CVS",
@@ -3194,7 +3194,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "CVX",
@@ -3212,7 +3212,7 @@
    "partial": false,
    "earn": "2027-01-29",
    "earn_time": "",
-   "days_to_earn": 35
+   "days_to_earn": 34
   },
   {
    "t": "CYTK",
@@ -3230,7 +3230,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "D",
@@ -3248,7 +3248,7 @@
    "partial": false,
    "earn": "2027-02-22",
    "earn_time": "",
-   "days_to_earn": 59
+   "days_to_earn": 58
   },
   {
    "t": "DAL",
@@ -3266,7 +3266,7 @@
    "partial": false,
    "earn": "2027-01-12",
    "earn_time": "",
-   "days_to_earn": 18
+   "days_to_earn": 17
   },
   {
    "t": "DASH",
@@ -3284,7 +3284,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "DD",
@@ -3302,7 +3302,7 @@
    "partial": true,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "DDOG",
@@ -3320,7 +3320,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "DE",
@@ -3338,7 +3338,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "DECK",
@@ -3356,7 +3356,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "DELL",
@@ -3374,7 +3374,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "DG",
@@ -3392,7 +3392,7 @@
    "partial": false,
    "earn": "2027-03-11",
    "earn_time": "",
-   "days_to_earn": 76
+   "days_to_earn": 75
   },
   {
    "t": "DGRO",
@@ -3428,7 +3428,7 @@
    "partial": false,
    "earn": "2027-01-19",
    "earn_time": "",
-   "days_to_earn": 25
+   "days_to_earn": 24
   },
   {
    "t": "DHR",
@@ -3446,7 +3446,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "DIA",
@@ -3482,7 +3482,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "DIS",
@@ -3500,7 +3500,7 @@
    "partial": false,
    "earn": "2027-02-01",
    "earn_time": "",
-   "days_to_earn": 38
+   "days_to_earn": 37
   },
   {
    "t": "DK",
@@ -3518,7 +3518,7 @@
    "partial": false,
    "earn": "2027-02-26",
    "earn_time": "",
-   "days_to_earn": 63
+   "days_to_earn": 62
   },
   {
    "t": "DKS",
@@ -3536,7 +3536,7 @@
    "partial": false,
    "earn": "2027-03-09",
    "earn_time": "",
-   "days_to_earn": 74
+   "days_to_earn": 73
   },
   {
    "t": "DLB",
@@ -3554,7 +3554,7 @@
    "partial": true,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "DLR",
@@ -3572,7 +3572,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "DLTR",
@@ -3590,7 +3590,7 @@
    "partial": false,
    "earn": "2027-03-15",
    "earn_time": "",
-   "days_to_earn": 80
+   "days_to_earn": 79
   },
   {
    "t": "DNTH",
@@ -3608,7 +3608,7 @@
    "partial": true,
    "earn": "2027-03-09",
    "earn_time": "",
-   "days_to_earn": 74
+   "days_to_earn": 73
   },
   {
    "t": "DOCN",
@@ -3626,7 +3626,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "DOCU",
@@ -3644,7 +3644,7 @@
    "partial": false,
    "earn": "2027-03-16",
    "earn_time": "",
-   "days_to_earn": 81
+   "days_to_earn": 80
   },
   {
    "t": "DOV",
@@ -3662,7 +3662,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "DRI",
@@ -3680,7 +3680,7 @@
    "partial": false,
    "earn": "2027-03-25",
    "earn_time": "",
-   "days_to_earn": 90
+   "days_to_earn": 89
   },
   {
    "t": "DT",
@@ -3698,7 +3698,7 @@
    "partial": false,
    "earn": "2027-02-08",
    "earn_time": "",
-   "days_to_earn": 45
+   "days_to_earn": 44
   },
   {
    "t": "DTE",
@@ -3716,7 +3716,7 @@
    "partial": true,
    "earn": "2027-02-16",
    "earn_time": "",
-   "days_to_earn": 53
+   "days_to_earn": 52
   },
   {
    "t": "DUK",
@@ -3734,7 +3734,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "DXCM",
@@ -3752,7 +3752,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "EBAY",
@@ -3770,7 +3770,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "ECHO",
@@ -3788,7 +3788,7 @@
    "partial": true,
    "earn": "2027-03-01",
    "earn_time": "",
-   "days_to_earn": 66
+   "days_to_earn": 65
   },
   {
    "t": "ECL",
@@ -3806,7 +3806,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "ED",
@@ -3824,7 +3824,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "EDV",
@@ -3896,7 +3896,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "EIX",
@@ -3914,7 +3914,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "EL",
@@ -3932,7 +3932,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "ELF",
@@ -3950,7 +3950,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "ELS",
@@ -3968,7 +3968,7 @@
    "partial": true,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "ELV",
@@ -3986,7 +3986,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "EMB",
@@ -4022,7 +4022,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "EMR",
@@ -4040,7 +4040,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "EMXC",
@@ -4076,7 +4076,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "EOG",
@@ -4094,7 +4094,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "EQH",
@@ -4112,7 +4112,7 @@
    "partial": true,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "ES",
@@ -4130,7 +4130,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "ESTC",
@@ -4148,7 +4148,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "ETN",
@@ -4166,7 +4166,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "ETR",
@@ -4184,7 +4184,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "ETSY",
@@ -4202,7 +4202,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "EVRG",
@@ -4220,7 +4220,7 @@
    "partial": true,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "EW",
@@ -4238,7 +4238,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "EWBC",
@@ -4256,7 +4256,7 @@
    "partial": true,
    "earn": "2027-01-21",
    "earn_time": "",
-   "days_to_earn": 27
+   "days_to_earn": 26
   },
   {
    "t": "EWC",
@@ -4364,7 +4364,7 @@
    "partial": false,
    "earn": "2027-02-16",
    "earn_time": "",
-   "days_to_earn": 53
+   "days_to_earn": 52
   },
   {
    "t": "EXEL",
@@ -4382,7 +4382,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "EXPD",
@@ -4400,7 +4400,7 @@
    "partial": true,
    "earn": "2027-02-16",
    "earn_time": "",
-   "days_to_earn": 53
+   "days_to_earn": 52
   },
   {
    "t": "EXPE",
@@ -4418,7 +4418,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "EXR",
@@ -4436,7 +4436,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "FAF",
@@ -4454,7 +4454,7 @@
    "partial": true,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "FANG",
@@ -4472,7 +4472,7 @@
    "partial": false,
    "earn": "2027-02-22",
    "earn_time": "",
-   "days_to_earn": 59
+   "days_to_earn": 58
   },
   {
    "t": "FAST",
@@ -4490,7 +4490,7 @@
    "partial": false,
    "earn": "2027-01-19",
    "earn_time": "",
-   "days_to_earn": 25
+   "days_to_earn": 24
   },
   {
    "t": "FCX",
@@ -4508,7 +4508,7 @@
    "partial": false,
    "earn": "2027-01-21",
    "earn_time": "",
-   "days_to_earn": 27
+   "days_to_earn": 26
   },
   {
    "t": "FDX",
@@ -4526,7 +4526,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "FDXF",
@@ -4544,7 +4544,7 @@
    "partial": true,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "FER",
@@ -4562,7 +4562,7 @@
    "partial": true,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "FERG",
@@ -4580,7 +4580,7 @@
    "partial": true,
    "earn": "2027-03-01",
    "earn_time": "",
-   "days_to_earn": 66
+   "days_to_earn": 65
   },
   {
    "t": "FEZ",
@@ -4616,7 +4616,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "FISV",
@@ -4634,7 +4634,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "FIVE",
@@ -4652,7 +4652,7 @@
    "partial": false,
    "earn": "2027-03-17",
    "earn_time": "",
-   "days_to_earn": 82
+   "days_to_earn": 81
   },
   {
    "t": "FLEX",
@@ -4670,7 +4670,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "FLR",
@@ -4688,7 +4688,7 @@
    "partial": false,
    "earn": "2027-02-19",
    "earn_time": "",
-   "days_to_earn": 56
+   "days_to_earn": 55
   },
   {
    "t": "FLS",
@@ -4706,7 +4706,7 @@
    "partial": true,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "FLUT",
@@ -4724,7 +4724,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "FNDF",
@@ -4760,7 +4760,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "FOX",
@@ -4778,7 +4778,7 @@
    "partial": true,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "FOXA",
@@ -4796,7 +4796,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "FR",
@@ -4814,7 +4814,7 @@
    "partial": true,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "FRO",
@@ -4832,7 +4832,7 @@
    "partial": false,
    "earn": "2027-02-26",
    "earn_time": "",
-   "days_to_earn": 63
+   "days_to_earn": 62
   },
   {
    "t": "FROG",
@@ -4850,7 +4850,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "FSLR",
@@ -4868,7 +4868,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "FTAI",
@@ -4886,7 +4886,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "FTI",
@@ -4904,7 +4904,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "FTNT",
@@ -4922,7 +4922,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "FTV",
@@ -4940,7 +4940,7 @@
    "partial": true,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "FUTU",
@@ -4958,7 +4958,7 @@
    "partial": false,
    "earn": "2027-03-11",
    "earn_time": "",
-   "days_to_earn": 76
+   "days_to_earn": 75
   },
   {
    "t": "FWONK",
@@ -4976,7 +4976,7 @@
    "partial": true,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "GD",
@@ -4994,7 +4994,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "GDDY",
@@ -5012,7 +5012,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "GDX",
@@ -5066,7 +5066,7 @@
    "partial": false,
    "earn": "2027-01-21",
    "earn_time": "",
-   "days_to_earn": 27
+   "days_to_earn": 26
   },
   {
    "t": "GEHC",
@@ -5084,7 +5084,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "GEV",
@@ -5102,7 +5102,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "GGG",
@@ -5120,7 +5120,7 @@
    "partial": true,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "GGLL",
@@ -5156,7 +5156,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "GILD",
@@ -5174,7 +5174,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "GKOS",
@@ -5192,7 +5192,7 @@
    "partial": true,
    "earn": "2027-02-16",
    "earn_time": "",
-   "days_to_earn": 53
+   "days_to_earn": 52
   },
   {
    "t": "GLD",
@@ -5228,7 +5228,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "GM",
@@ -5246,7 +5246,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "GMAB",
@@ -5264,7 +5264,7 @@
    "partial": true,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "GMED",
@@ -5282,7 +5282,7 @@
    "partial": true,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "GOOG",
@@ -5300,7 +5300,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "GOOGL",
@@ -5318,7 +5318,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "GPC",
@@ -5336,7 +5336,7 @@
    "partial": false,
    "earn": "2027-02-16",
    "earn_time": "",
-   "days_to_earn": 53
+   "days_to_earn": 52
   },
   {
    "t": "GPIQ",
@@ -5390,7 +5390,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "GRAL",
@@ -5408,7 +5408,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "GS",
@@ -5426,7 +5426,7 @@
    "partial": false,
    "earn": "2027-01-19",
    "earn_time": "",
-   "days_to_earn": 25
+   "days_to_earn": 24
   },
   {
    "t": "GTLB",
@@ -5444,7 +5444,7 @@
    "partial": false,
    "earn": "2027-03-02",
    "earn_time": "",
-   "days_to_earn": 67
+   "days_to_earn": 66
   },
   {
    "t": "GWRE",
@@ -5462,7 +5462,7 @@
    "partial": false,
    "earn": "2027-03-04",
    "earn_time": "",
-   "days_to_earn": 69
+   "days_to_earn": 68
   },
   {
    "t": "GXO",
@@ -5480,7 +5480,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "HALO",
@@ -5498,7 +5498,7 @@
    "partial": false,
    "earn": "2027-02-16",
    "earn_time": "",
-   "days_to_earn": 53
+   "days_to_earn": 52
   },
   {
    "t": "HAS",
@@ -5516,7 +5516,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "HCA",
@@ -5534,7 +5534,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "HD",
@@ -5552,7 +5552,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "HIG",
@@ -5570,7 +5570,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "HLT",
@@ -5588,7 +5588,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "HNGE",
@@ -5606,7 +5606,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "HON",
@@ -5624,7 +5624,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "HONA",
@@ -5642,7 +5642,7 @@
    "partial": true,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "HOOD",
@@ -5660,7 +5660,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "HPE",
@@ -5678,7 +5678,7 @@
    "partial": false,
    "earn": "2027-03-02",
    "earn_time": "",
-   "days_to_earn": 67
+   "days_to_earn": 66
   },
   {
    "t": "HSBC",
@@ -5696,7 +5696,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "HSIC",
@@ -5714,7 +5714,7 @@
    "partial": true,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "HSY",
@@ -5732,7 +5732,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "HTHT",
@@ -5750,7 +5750,7 @@
    "partial": true,
    "earn": "2027-03-18",
    "earn_time": "",
-   "days_to_earn": 83
+   "days_to_earn": 82
   },
   {
    "t": "HUBS",
@@ -5768,7 +5768,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "HUM",
@@ -5786,7 +5786,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "HUT",
@@ -5804,7 +5804,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "HWC",
@@ -5822,7 +5822,7 @@
    "partial": true,
    "earn": "2027-01-19",
    "earn_time": "",
-   "days_to_earn": 25
+   "days_to_earn": 24
   },
   {
    "t": "HWM",
@@ -5840,7 +5840,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "HYG",
@@ -5930,7 +5930,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "IBM",
@@ -5948,7 +5948,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "ICE",
@@ -5966,7 +5966,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "IEF",
@@ -6074,7 +6074,7 @@
    "partial": true,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "IGIB",
@@ -6182,7 +6182,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "INCY",
@@ -6200,7 +6200,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "INDA",
@@ -6236,7 +6236,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "INTC",
@@ -6254,7 +6254,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "INTU",
@@ -6272,7 +6272,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "IQV",
@@ -6290,7 +6290,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "IR",
@@ -6308,7 +6308,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "IRM",
@@ -6326,7 +6326,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "ISRG",
@@ -6344,7 +6344,7 @@
    "partial": false,
    "earn": "2027-01-21",
    "earn_time": "",
-   "days_to_earn": 27
+   "days_to_earn": 26
   },
   {
    "t": "ITA",
@@ -6416,7 +6416,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "IUSG",
@@ -6686,7 +6686,7 @@
    "partial": false,
    "earn": "2027-03-17",
    "earn_time": "",
-   "days_to_earn": 82
+   "days_to_earn": 81
   },
   {
    "t": "JCI",
@@ -6704,7 +6704,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "JEPI",
@@ -6758,7 +6758,7 @@
    "partial": true,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "JNJ",
@@ -6776,7 +6776,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "JNK",
@@ -6812,7 +6812,7 @@
    "partial": false,
    "earn": "2027-01-14",
    "earn_time": "",
-   "days_to_earn": 20
+   "days_to_earn": 19
   },
   {
    "t": "JPST",
@@ -6884,7 +6884,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "KIE",
@@ -6920,7 +6920,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "KLAC",
@@ -6938,7 +6938,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "KMB",
@@ -6956,7 +6956,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "KMX",
@@ -6974,7 +6974,7 @@
    "partial": false,
    "earn": "2027-04-13",
    "earn_time": "",
-   "days_to_earn": 109
+   "days_to_earn": 108
   },
   {
    "t": "KNTK",
@@ -6992,7 +6992,7 @@
    "partial": true,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "KNX",
@@ -7010,7 +7010,7 @@
    "partial": false,
    "earn": "2027-01-20",
    "earn_time": "",
-   "days_to_earn": 26
+   "days_to_earn": 25
   },
   {
    "t": "KO",
@@ -7028,7 +7028,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "KOD",
@@ -7046,7 +7046,7 @@
    "partial": true,
    "earn": "2027-03-30",
    "earn_time": "",
-   "days_to_earn": 95
+   "days_to_earn": 94
   },
   {
    "t": "KR",
@@ -7064,7 +7064,7 @@
    "partial": false,
    "earn": "2027-03-04",
    "earn_time": "",
-   "days_to_earn": 69
+   "days_to_earn": 68
   },
   {
    "t": "KRE",
@@ -7100,7 +7100,7 @@
    "partial": true,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "L",
@@ -7118,7 +7118,7 @@
    "partial": true,
    "earn": "2027-02-08",
    "earn_time": "",
-   "days_to_earn": 45
+   "days_to_earn": 44
   },
   {
    "t": "LDOS",
@@ -7136,7 +7136,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "LEN",
@@ -7154,7 +7154,7 @@
    "partial": false,
    "earn": "2027-03-11",
    "earn_time": "",
-   "days_to_earn": 76
+   "days_to_earn": 75
   },
   {
    "t": "LHX",
@@ -7172,7 +7172,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "LIN",
@@ -7190,7 +7190,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "LITE",
@@ -7208,7 +7208,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "LLY",
@@ -7226,7 +7226,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "LMT",
@@ -7244,7 +7244,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "LNG",
@@ -7262,7 +7262,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "LNT",
@@ -7280,7 +7280,7 @@
    "partial": true,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "LOW",
@@ -7298,7 +7298,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "LQD",
@@ -7334,7 +7334,7 @@
    "partial": false,
    "earn": "2027-03-11",
    "earn_time": "",
-   "days_to_earn": 76
+   "days_to_earn": 75
   },
   {
    "t": "LRCX",
@@ -7352,7 +7352,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "LSCC",
@@ -7370,7 +7370,7 @@
    "partial": false,
    "earn": "2027-02-08",
    "earn_time": "",
-   "days_to_earn": 45
+   "days_to_earn": 44
   },
   {
    "t": "LULU",
@@ -7388,7 +7388,7 @@
    "partial": false,
    "earn": "2027-03-16",
    "earn_time": "",
-   "days_to_earn": 81
+   "days_to_earn": 80
   },
   {
    "t": "LW",
@@ -7406,7 +7406,7 @@
    "partial": false,
    "earn": "2027-01-07",
    "earn_time": "",
-   "days_to_earn": 13
+   "days_to_earn": 12
   },
   {
    "t": "LYV",
@@ -7424,7 +7424,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "MA",
@@ -7442,7 +7442,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "MAA",
@@ -7460,7 +7460,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "MAGS",
@@ -7496,7 +7496,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "MAS",
@@ -7514,7 +7514,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "MBB",
@@ -7550,7 +7550,7 @@
    "partial": true,
    "earn": "2027-03-18",
    "earn_time": "",
-   "days_to_earn": 83
+   "days_to_earn": 82
   },
   {
    "t": "MCD",
@@ -7568,7 +7568,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "MCHP",
@@ -7586,7 +7586,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "MDB",
@@ -7604,7 +7604,7 @@
    "partial": false,
    "earn": "2027-03-02",
    "earn_time": "",
-   "days_to_earn": 67
+   "days_to_earn": 66
   },
   {
    "t": "MDLZ",
@@ -7622,7 +7622,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "MDT",
@@ -7640,7 +7640,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "MET",
@@ -7658,7 +7658,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "META",
@@ -7676,7 +7676,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "MGA",
@@ -7694,7 +7694,7 @@
    "partial": false,
    "earn": "2027-02-12",
    "earn_time": "",
-   "days_to_earn": 49
+   "days_to_earn": 48
   },
   {
    "t": "MGK",
@@ -7748,7 +7748,7 @@
    "partial": false,
    "earn": "2027-02-16",
    "earn_time": "",
-   "days_to_earn": 53
+   "days_to_earn": 52
   },
   {
    "t": "MLI",
@@ -7766,7 +7766,7 @@
    "partial": true,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "MMM",
@@ -7784,7 +7784,7 @@
    "partial": false,
    "earn": "2027-01-19",
    "earn_time": "",
-   "days_to_earn": 25
+   "days_to_earn": 24
   },
   {
    "t": "MO",
@@ -7802,7 +7802,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "MOD",
@@ -7820,7 +7820,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "MPC",
@@ -7838,7 +7838,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "MPLX",
@@ -7856,7 +7856,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "MRK",
@@ -7874,7 +7874,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "MRNA",
@@ -7892,7 +7892,7 @@
    "partial": false,
    "earn": "2027-02-12",
    "earn_time": "",
-   "days_to_earn": 49
+   "days_to_earn": 48
   },
   {
    "t": "MRSH",
@@ -7910,7 +7910,7 @@
    "partial": true,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "MRVL",
@@ -7928,7 +7928,7 @@
    "partial": false,
    "earn": "2027-03-04",
    "earn_time": "",
-   "days_to_earn": 69
+   "days_to_earn": 68
   },
   {
    "t": "MS",
@@ -7946,7 +7946,7 @@
    "partial": false,
    "earn": "2027-01-14",
    "earn_time": "",
-   "days_to_earn": 20
+   "days_to_earn": 19
   },
   {
    "t": "MSFT",
@@ -7964,7 +7964,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "MSI",
@@ -7982,7 +7982,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "MSTR",
@@ -8000,7 +8000,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "MT",
@@ -8018,7 +8018,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "MTB",
@@ -8036,7 +8036,7 @@
    "partial": false,
    "earn": "2027-01-19",
    "earn_time": "",
-   "days_to_earn": 25
+   "days_to_earn": 24
   },
   {
    "t": "MTSI",
@@ -8054,7 +8054,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "MTUM",
@@ -8090,7 +8090,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "MU",
@@ -8108,7 +8108,7 @@
    "partial": false,
    "earn": "2027-03-24",
    "earn_time": "",
-   "days_to_earn": 89
+   "days_to_earn": 88
   },
   {
    "t": "MUB",
@@ -8144,7 +8144,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "NBIX",
@@ -8162,7 +8162,7 @@
    "partial": true,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "NDAQ",
@@ -8180,7 +8180,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "NEE",
@@ -8198,7 +8198,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "NEM",
@@ -8216,7 +8216,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "NET",
@@ -8234,7 +8234,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "NFG",
@@ -8252,7 +8252,7 @@
    "partial": true,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "NFLX",
@@ -8270,7 +8270,7 @@
    "partial": false,
    "earn": "2027-01-21",
    "earn_time": "",
-   "days_to_earn": 27
+   "days_to_earn": 26
   },
   {
    "t": "NOBL",
@@ -8306,7 +8306,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "NRG",
@@ -8324,7 +8324,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "NTAP",
@@ -8342,7 +8342,7 @@
    "partial": false,
    "earn": "2027-03-04",
    "earn_time": "",
-   "days_to_earn": 69
+   "days_to_earn": 68
   },
   {
    "t": "NTNX",
@@ -8360,7 +8360,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "NTR",
@@ -8378,7 +8378,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "NTRA",
@@ -8396,7 +8396,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "NTRS",
@@ -8414,7 +8414,7 @@
    "partial": true,
    "earn": "2027-01-21",
    "earn_time": "",
-   "days_to_earn": 27
+   "days_to_earn": 26
   },
   {
    "t": "NUE",
@@ -8432,7 +8432,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "NVDA",
@@ -8450,7 +8450,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "NVS",
@@ -8468,7 +8468,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "NVT",
@@ -8486,7 +8486,7 @@
    "partial": false,
    "earn": "2027-02-05",
    "earn_time": "",
-   "days_to_earn": 42
+   "days_to_earn": 41
   },
   {
    "t": "NXPI",
@@ -8504,7 +8504,7 @@
    "partial": false,
    "earn": "2027-02-01",
    "earn_time": "",
-   "days_to_earn": 38
+   "days_to_earn": 37
   },
   {
    "t": "NXT",
@@ -8522,7 +8522,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "NYT",
@@ -8540,7 +8540,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "O",
@@ -8558,7 +8558,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "OC",
@@ -8576,7 +8576,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "ODFL",
@@ -8594,7 +8594,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "OGE",
@@ -8612,7 +8612,7 @@
    "partial": true,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "OKE",
@@ -8630,7 +8630,7 @@
    "partial": false,
    "earn": "2027-02-22",
    "earn_time": "",
-   "days_to_earn": 59
+   "days_to_earn": 58
   },
   {
    "t": "OKTA",
@@ -8648,7 +8648,7 @@
    "partial": false,
    "earn": "2027-03-03",
    "earn_time": "",
-   "days_to_earn": 68
+   "days_to_earn": 67
   },
   {
    "t": "OLLI",
@@ -8666,7 +8666,7 @@
    "partial": false,
    "earn": "2027-03-11",
    "earn_time": "",
-   "days_to_earn": 76
+   "days_to_earn": 75
   },
   {
    "t": "OMC",
@@ -8684,7 +8684,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "OMF",
@@ -8702,7 +8702,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "ON",
@@ -8720,7 +8720,7 @@
    "partial": false,
    "earn": "2027-02-08",
    "earn_time": "",
-   "days_to_earn": 45
+   "days_to_earn": 44
   },
   {
    "t": "ORA",
@@ -8738,7 +8738,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "ORCL",
@@ -8756,7 +8756,7 @@
    "partial": false,
    "earn": "2027-03-11",
    "earn_time": "",
-   "days_to_earn": 76
+   "days_to_earn": 75
   },
   {
    "t": "ORKA",
@@ -8774,7 +8774,7 @@
    "partial": true,
    "earn": "2027-03-11",
    "earn_time": "",
-   "days_to_earn": 76
+   "days_to_earn": 75
   },
   {
    "t": "ORLY",
@@ -8792,7 +8792,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "OTIS",
@@ -8810,7 +8810,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "OVV",
@@ -8828,7 +8828,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "OXY",
@@ -8846,7 +8846,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "P",
@@ -8864,7 +8864,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "PANW",
@@ -8882,7 +8882,7 @@
    "partial": false,
    "earn": "2027-02-16",
    "earn_time": "",
-   "days_to_earn": 53
+   "days_to_earn": 52
   },
   {
    "t": "PAVE",
@@ -8918,7 +8918,7 @@
    "partial": false,
    "earn": "2027-03-24",
    "earn_time": "",
-   "days_to_earn": 89
+   "days_to_earn": 88
   },
   {
    "t": "PB",
@@ -8936,7 +8936,7 @@
    "partial": true,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "PBF",
@@ -8954,7 +8954,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "PCAR",
@@ -8972,7 +8972,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "PCOR",
@@ -8990,7 +8990,7 @@
    "partial": true,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "PDD",
@@ -9008,7 +9008,7 @@
    "partial": false,
    "earn": "2027-03-25",
    "earn_time": "",
-   "days_to_earn": 90
+   "days_to_earn": 89
   },
   {
    "t": "PEG",
@@ -9026,7 +9026,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "PEP",
@@ -9044,7 +9044,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "PFG",
@@ -9062,7 +9062,7 @@
    "partial": true,
    "earn": "2027-02-08",
    "earn_time": "",
-   "days_to_earn": 45
+   "days_to_earn": 44
   },
   {
    "t": "PFGC",
@@ -9080,7 +9080,7 @@
    "partial": true,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "PG",
@@ -9098,7 +9098,7 @@
    "partial": false,
    "earn": "2027-01-22",
    "earn_time": "",
-   "days_to_earn": 28
+   "days_to_earn": 27
   },
   {
    "t": "PGR",
@@ -9116,7 +9116,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "PHM",
@@ -9134,7 +9134,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "PLD",
@@ -9152,7 +9152,7 @@
    "partial": false,
    "earn": "2027-01-21",
    "earn_time": "",
-   "days_to_earn": 27
+   "days_to_earn": 26
   },
   {
    "t": "PLNT",
@@ -9170,7 +9170,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "PLTR",
@@ -9188,7 +9188,7 @@
    "partial": false,
    "earn": "2027-02-01",
    "earn_time": "",
-   "days_to_earn": 38
+   "days_to_earn": 37
   },
   {
    "t": "PM",
@@ -9206,7 +9206,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "PNC",
@@ -9224,7 +9224,7 @@
    "partial": false,
    "earn": "2027-01-15",
    "earn_time": "",
-   "days_to_earn": 21
+   "days_to_earn": 20
   },
   {
    "t": "PNFP",
@@ -9242,7 +9242,7 @@
    "partial": true,
    "earn": "2027-01-20",
    "earn_time": "",
-   "days_to_earn": 26
+   "days_to_earn": 25
   },
   {
    "t": "PNR",
@@ -9260,7 +9260,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "PNW",
@@ -9278,7 +9278,7 @@
    "partial": true,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "PODD",
@@ -9296,7 +9296,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "PPG",
@@ -9314,7 +9314,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "PRU",
@@ -9332,7 +9332,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "PSX",
@@ -9350,7 +9350,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "PTC",
@@ -9368,7 +9368,7 @@
    "partial": true,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "PWR",
@@ -9386,7 +9386,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "PYPL",
@@ -9404,7 +9404,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "Q",
@@ -9422,7 +9422,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "QCOM",
@@ -9440,7 +9440,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "QID",
@@ -9494,7 +9494,7 @@
    "partial": true,
    "earn": "2027-03-23",
    "earn_time": "",
-   "days_to_earn": 88
+   "days_to_earn": 87
   },
   {
    "t": "QQQ",
@@ -9566,7 +9566,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "QUAL",
@@ -9602,7 +9602,7 @@
    "partial": true,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "RBA",
@@ -9620,7 +9620,7 @@
    "partial": true,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "RBLX",
@@ -9638,7 +9638,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "RBRK",
@@ -9656,7 +9656,7 @@
    "partial": false,
    "earn": "2027-03-11",
    "earn_time": "",
-   "days_to_earn": 76
+   "days_to_earn": 75
   },
   {
    "t": "RCL",
@@ -9674,7 +9674,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "RDDT",
@@ -9692,7 +9692,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "REG",
@@ -9710,7 +9710,7 @@
    "partial": true,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "RH",
@@ -9728,7 +9728,7 @@
    "partial": false,
    "earn": "2027-03-31",
    "earn_time": "",
-   "days_to_earn": 96
+   "days_to_earn": 95
   },
   {
    "t": "RIO",
@@ -9746,7 +9746,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "RJF",
@@ -9764,7 +9764,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "RKLB",
@@ -9782,7 +9782,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "RMBS",
@@ -9800,7 +9800,7 @@
    "partial": false,
    "earn": "2027-02-01",
    "earn_time": "",
-   "days_to_earn": 38
+   "days_to_earn": 37
   },
   {
    "t": "RNG",
@@ -9818,7 +9818,7 @@
    "partial": true,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "ROST",
@@ -9836,7 +9836,7 @@
    "partial": false,
    "earn": "2027-03-04",
    "earn_time": "",
-   "days_to_earn": 69
+   "days_to_earn": 68
   },
   {
    "t": "RPM",
@@ -9854,7 +9854,7 @@
    "partial": true,
    "earn": "2027-01-05",
    "earn_time": "",
-   "days_to_earn": 11
+   "days_to_earn": 10
   },
   {
    "t": "RPRX",
@@ -9872,7 +9872,7 @@
    "partial": true,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "RSG",
@@ -9890,7 +9890,7 @@
    "partial": false,
    "earn": "2027-02-16",
    "earn_time": "",
-   "days_to_earn": 53
+   "days_to_earn": 52
   },
   {
    "t": "RSP",
@@ -9944,7 +9944,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "RVMD",
@@ -9962,7 +9962,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "RYAAY",
@@ -9980,7 +9980,7 @@
    "partial": true,
    "earn": "2027-01-25",
    "earn_time": "",
-   "days_to_earn": 31
+   "days_to_earn": 30
   },
   {
    "t": "RYTM",
@@ -9998,7 +9998,7 @@
    "partial": true,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "SAP",
@@ -10016,7 +10016,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "SBIT",
@@ -10052,7 +10052,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "SCCO",
@@ -10070,7 +10070,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "SCHW",
@@ -10088,7 +10088,7 @@
    "partial": false,
    "earn": "2027-01-21",
    "earn_time": "",
-   "days_to_earn": 27
+   "days_to_earn": 26
   },
   {
    "t": "SCI",
@@ -10106,7 +10106,7 @@
    "partial": true,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "SDS",
@@ -10142,7 +10142,7 @@
    "partial": false,
    "earn": "2027-03-02",
    "earn_time": "",
-   "days_to_earn": 67
+   "days_to_earn": 66
   },
   {
    "t": "SEI",
@@ -10160,7 +10160,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "SF",
@@ -10178,7 +10178,7 @@
    "partial": true,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "SGI",
@@ -10196,7 +10196,7 @@
    "partial": false,
    "earn": "2027-02-16",
    "earn_time": "",
-   "days_to_earn": 53
+   "days_to_earn": 52
   },
   {
    "t": "SGOV",
@@ -10232,7 +10232,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "SHEL",
@@ -10250,7 +10250,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "SHLD",
@@ -10286,7 +10286,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "SHV",
@@ -10322,7 +10322,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "SHY",
@@ -10358,7 +10358,7 @@
    "partial": false,
    "earn": "2027-03-18",
    "earn_time": "",
-   "days_to_earn": 83
+   "days_to_earn": 82
   },
   {
    "t": "SIL",
@@ -10394,7 +10394,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "SJM",
@@ -10412,7 +10412,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "SKHY",
@@ -10430,7 +10430,7 @@
    "partial": true,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "SLG",
@@ -10448,7 +10448,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "SMH",
@@ -10484,7 +10484,7 @@
    "partial": false,
    "earn": "2027-03-15",
    "earn_time": "",
-   "days_to_earn": 80
+   "days_to_earn": 79
   },
   {
    "t": "SN",
@@ -10502,7 +10502,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "SNDK",
@@ -10520,7 +10520,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "SNOW",
@@ -10538,7 +10538,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "SNPS",
@@ -10556,7 +10556,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "SNY",
@@ -10574,7 +10574,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "SO",
@@ -10592,7 +10592,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "SOLS",
@@ -10610,7 +10610,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "SOLV",
@@ -10628,7 +10628,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "SOXQ",
@@ -10682,7 +10682,7 @@
    "partial": true,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "SPG",
@@ -10700,7 +10700,7 @@
    "partial": false,
    "earn": "2027-02-01",
    "earn_time": "",
-   "days_to_earn": 38
+   "days_to_earn": 37
   },
   {
    "t": "SPGI",
@@ -10718,7 +10718,7 @@
    "partial": true,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "SPHD",
@@ -10826,7 +10826,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "SPSM",
@@ -10970,7 +10970,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "SSB",
@@ -10988,7 +10988,7 @@
    "partial": true,
    "earn": "2027-01-21",
    "earn_time": "",
-   "days_to_earn": 27
+   "days_to_earn": 26
   },
   {
    "t": "SSNC",
@@ -11006,7 +11006,7 @@
    "partial": true,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "SSO",
@@ -11042,7 +11042,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "STT",
@@ -11060,7 +11060,7 @@
    "partial": false,
    "earn": "2027-01-15",
    "earn_time": "",
-   "days_to_earn": 21
+   "days_to_earn": 20
   },
   {
    "t": "STX",
@@ -11078,7 +11078,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "STZ",
@@ -11096,7 +11096,7 @@
    "partial": false,
    "earn": "2027-01-06",
    "earn_time": "",
-   "days_to_earn": 12
+   "days_to_earn": 11
   },
   {
    "t": "SU",
@@ -11114,7 +11114,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "SUI",
@@ -11132,7 +11132,7 @@
    "partial": true,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "SUNB",
@@ -11150,7 +11150,7 @@
    "partial": true,
    "earn": "2027-03-10",
    "earn_time": "",
-   "days_to_earn": 75
+   "days_to_earn": 74
   },
   {
    "t": "SWK",
@@ -11168,7 +11168,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "SWKS",
@@ -11186,7 +11186,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "SYF",
@@ -11204,7 +11204,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "SYK",
@@ -11222,7 +11222,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "SYNA",
@@ -11240,7 +11240,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "SYRE",
@@ -11258,7 +11258,7 @@
    "partial": true,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "SYY",
@@ -11276,7 +11276,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "TD",
@@ -11294,7 +11294,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "TEAM",
@@ -11312,7 +11312,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "TECL",
@@ -11348,7 +11348,7 @@
    "partial": false,
    "earn": "2027-01-20",
    "earn_time": "",
-   "days_to_earn": 26
+   "days_to_earn": 25
   },
   {
    "t": "TEM",
@@ -11366,7 +11366,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "TENB",
@@ -11384,7 +11384,7 @@
    "partial": true,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "TER",
@@ -11402,7 +11402,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "TEX",
@@ -11420,7 +11420,7 @@
    "partial": true,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "TGT",
@@ -11438,7 +11438,7 @@
    "partial": false,
    "earn": "2027-03-03",
    "earn_time": "",
-   "days_to_earn": 68
+   "days_to_earn": 67
   },
   {
    "t": "TGTX",
@@ -11456,7 +11456,7 @@
    "partial": false,
    "earn": "2027-03-01",
    "earn_time": "",
-   "days_to_earn": 66
+   "days_to_earn": 65
   },
   {
    "t": "THO",
@@ -11474,7 +11474,7 @@
    "partial": false,
    "earn": "2027-03-03",
    "earn_time": "",
-   "days_to_earn": 68
+   "days_to_earn": 67
   },
   {
    "t": "TIP",
@@ -11510,7 +11510,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "TKO",
@@ -11528,7 +11528,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "TLH",
@@ -11582,7 +11582,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "TMUS",
@@ -11600,7 +11600,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "TOL",
@@ -11618,7 +11618,7 @@
    "partial": false,
    "earn": "2027-02-16",
    "earn_time": "",
-   "days_to_earn": 53
+   "days_to_earn": 52
   },
   {
    "t": "TPR",
@@ -11636,7 +11636,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "TQQQ",
@@ -11672,7 +11672,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "TRGP",
@@ -11690,7 +11690,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "TRI",
@@ -11708,7 +11708,7 @@
    "partial": true,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "TRMB",
@@ -11726,7 +11726,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "TROW",
@@ -11744,7 +11744,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "TRP",
@@ -11762,7 +11762,7 @@
    "partial": false,
    "earn": "2027-02-12",
    "earn_time": "",
-   "days_to_earn": 49
+   "days_to_earn": 48
   },
   {
    "t": "TRU",
@@ -11780,7 +11780,7 @@
    "partial": true,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "TRV",
@@ -11798,7 +11798,7 @@
    "partial": false,
    "earn": "2027-01-21",
    "earn_time": "",
-   "days_to_earn": 27
+   "days_to_earn": 26
   },
   {
    "t": "TSEM",
@@ -11816,7 +11816,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "TSLA",
@@ -11834,7 +11834,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "TSM",
@@ -11852,7 +11852,7 @@
    "partial": false,
    "earn": "2027-01-14",
    "earn_time": "",
-   "days_to_earn": 20
+   "days_to_earn": 19
   },
   {
    "t": "TSN",
@@ -11870,7 +11870,7 @@
    "partial": false,
    "earn": "2027-02-08",
    "earn_time": "",
-   "days_to_earn": 45
+   "days_to_earn": 44
   },
   {
    "t": "TT",
@@ -11888,7 +11888,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "TTAN",
@@ -11906,7 +11906,7 @@
    "partial": false,
    "earn": "2027-03-11",
    "earn_time": "",
-   "days_to_earn": 76
+   "days_to_earn": 75
   },
   {
    "t": "TTC",
@@ -11924,7 +11924,7 @@
    "partial": true,
    "earn": "2027-03-04",
    "earn_time": "",
-   "days_to_earn": 69
+   "days_to_earn": 68
   },
   {
    "t": "TTE",
@@ -11942,7 +11942,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "TTMI",
@@ -11960,7 +11960,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "TTWO",
@@ -11978,7 +11978,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "TVTX",
@@ -11996,7 +11996,7 @@
    "partial": true,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "TW",
@@ -12014,7 +12014,7 @@
    "partial": true,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "TWLO",
@@ -12032,7 +12032,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "TWST",
@@ -12050,7 +12050,7 @@
    "partial": false,
    "earn": "2027-02-01",
    "earn_time": "",
-   "days_to_earn": 38
+   "days_to_earn": 37
   },
   {
    "t": "TXG",
@@ -12068,7 +12068,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "TXN",
@@ -12086,7 +12086,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "TXT",
@@ -12104,7 +12104,7 @@
    "partial": false,
    "earn": "2027-01-27",
    "earn_time": "",
-   "days_to_earn": 33
+   "days_to_earn": 32
   },
   {
    "t": "TZA",
@@ -12140,7 +12140,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "UAL",
@@ -12158,7 +12158,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "UBER",
@@ -12176,7 +12176,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "UDOW",
@@ -12212,7 +12212,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "UMBF",
@@ -12230,7 +12230,7 @@
    "partial": true,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "UNH",
@@ -12248,7 +12248,7 @@
    "partial": false,
    "earn": "2027-01-15",
    "earn_time": "",
-   "days_to_earn": 21
+   "days_to_earn": 20
   },
   {
    "t": "UNM",
@@ -12266,7 +12266,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "UNP",
@@ -12284,7 +12284,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "UPRO",
@@ -12320,7 +12320,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "URBN",
@@ -12338,7 +12338,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "URTH",
@@ -12374,7 +12374,7 @@
    "partial": false,
    "earn": "2027-01-15",
    "earn_time": "",
-   "days_to_earn": 21
+   "days_to_earn": 20
   },
   {
    "t": "USFD",
@@ -12392,7 +12392,7 @@
    "partial": true,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "USFR",
@@ -12464,7 +12464,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "VCIT",
@@ -12554,7 +12554,7 @@
    "partial": false,
    "earn": "2027-03-10",
    "earn_time": "",
-   "days_to_earn": 75
+   "days_to_earn": 74
   },
   {
    "t": "VEU",
@@ -12698,7 +12698,7 @@
    "partial": false,
    "earn": "2027-03-02",
    "earn_time": "",
-   "days_to_earn": 67
+   "days_to_earn": 66
   },
   {
    "t": "VIRT",
@@ -12716,7 +12716,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "VIST",
@@ -12734,7 +12734,7 @@
    "partial": false,
    "earn": "2027-03-03",
    "earn_time": "",
-   "days_to_earn": 68
+   "days_to_earn": 67
   },
   {
    "t": "VLO",
@@ -12752,7 +12752,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "VLTO",
@@ -12770,7 +12770,7 @@
    "partial": true,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "VMC",
@@ -12788,7 +12788,7 @@
    "partial": false,
    "earn": "2027-02-16",
    "earn_time": "",
-   "days_to_earn": 53
+   "days_to_earn": 52
   },
   {
    "t": "VMRK",
@@ -12806,7 +12806,7 @@
    "partial": true,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "VNQ",
@@ -12896,7 +12896,7 @@
    "partial": true,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "VRSK",
@@ -12914,7 +12914,7 @@
    "partial": false,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "VRT",
@@ -12932,7 +12932,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "VRTX",
@@ -12950,7 +12950,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "VSAT",
@@ -12968,7 +12968,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "VST",
@@ -12986,7 +12986,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "VSXY",
@@ -13004,7 +13004,7 @@
    "partial": false,
    "earn": "2027-03-04",
    "earn_time": "",
-   "days_to_earn": 69
+   "days_to_earn": 68
   },
   {
    "t": "VT",
@@ -13058,7 +13058,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "VTV",
@@ -13166,7 +13166,7 @@
    "partial": true,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "VYM",
@@ -13220,7 +13220,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "W",
@@ -13238,7 +13238,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "WAL",
@@ -13256,7 +13256,7 @@
    "partial": false,
    "earn": "2027-01-26",
    "earn_time": "",
-   "days_to_earn": 32
+   "days_to_earn": 31
   },
   {
    "t": "WCN",
@@ -13274,7 +13274,7 @@
    "partial": true,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "WDAY",
@@ -13292,7 +13292,7 @@
    "partial": false,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "WDC",
@@ -13310,7 +13310,7 @@
    "partial": false,
    "earn": "2027-01-28",
    "earn_time": "",
-   "days_to_earn": 34
+   "days_to_earn": 33
   },
   {
    "t": "WEC",
@@ -13328,7 +13328,7 @@
    "partial": false,
    "earn": "2027-02-02",
    "earn_time": "",
-   "days_to_earn": 39
+   "days_to_earn": 38
   },
   {
    "t": "WELL",
@@ -13346,7 +13346,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "WFC",
@@ -13364,7 +13364,7 @@
    "partial": false,
    "earn": "2027-01-14",
    "earn_time": "",
-   "days_to_earn": 20
+   "days_to_earn": 19
   },
   {
    "t": "WH",
@@ -13382,7 +13382,7 @@
    "partial": true,
    "earn": "2027-02-17",
    "earn_time": "",
-   "days_to_earn": 54
+   "days_to_earn": 53
   },
   {
    "t": "WLK",
@@ -13400,7 +13400,7 @@
    "partial": true,
    "earn": "2027-02-23",
    "earn_time": "",
-   "days_to_earn": 60
+   "days_to_earn": 59
   },
   {
    "t": "WM",
@@ -13418,7 +13418,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "WMB",
@@ -13436,7 +13436,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "WMT",
@@ -13454,7 +13454,7 @@
    "partial": false,
    "earn": "2027-02-18",
    "earn_time": "",
-   "days_to_earn": 55
+   "days_to_earn": 54
   },
   {
    "t": "WPC",
@@ -13472,7 +13472,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "WPM",
@@ -13490,7 +13490,7 @@
    "partial": false,
    "earn": "2027-03-11",
    "earn_time": "",
-   "days_to_earn": 76
+   "days_to_earn": 75
   },
   {
    "t": "WRB",
@@ -13508,7 +13508,7 @@
    "partial": false,
    "earn": "2027-01-25",
    "earn_time": "",
-   "days_to_earn": 31
+   "days_to_earn": 30
   },
   {
    "t": "WSM",
@@ -13526,7 +13526,7 @@
    "partial": false,
    "earn": "2027-03-17",
    "earn_time": "",
-   "days_to_earn": 82
+   "days_to_earn": 81
   },
   {
    "t": "WYNN",
@@ -13544,7 +13544,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   },
   {
    "t": "XBI",
@@ -13580,7 +13580,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "XENE",
@@ -13598,7 +13598,7 @@
    "partial": true,
    "earn": "2027-03-01",
    "earn_time": "",
-   "days_to_earn": 66
+   "days_to_earn": 65
   },
   {
    "t": "XHB",
@@ -13814,7 +13814,7 @@
    "partial": false,
    "earn": "2027-01-29",
    "earn_time": "",
-   "days_to_earn": 35
+   "days_to_earn": 34
   },
   {
    "t": "XOP",
@@ -13850,7 +13850,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "XRT",
@@ -13886,7 +13886,7 @@
    "partial": false,
    "earn": "2027-02-09",
    "earn_time": "",
-   "days_to_earn": 46
+   "days_to_earn": 45
   },
   {
    "t": "XYZ",
@@ -13904,7 +13904,7 @@
    "partial": false,
    "earn": "2027-03-01",
    "earn_time": "",
-   "days_to_earn": 66
+   "days_to_earn": 65
   },
   {
    "t": "YOU",
@@ -13922,7 +13922,7 @@
    "partial": false,
    "earn": "2027-02-24",
    "earn_time": "",
-   "days_to_earn": 61
+   "days_to_earn": 60
   },
   {
    "t": "YUM",
@@ -13940,7 +13940,7 @@
    "partial": false,
    "earn": "2027-02-03",
    "earn_time": "",
-   "days_to_earn": 40
+   "days_to_earn": 39
   },
   {
    "t": "YUMC",
@@ -13958,7 +13958,7 @@
    "partial": false,
    "earn": "2027-02-04",
    "earn_time": "",
-   "days_to_earn": 41
+   "days_to_earn": 40
   },
   {
    "t": "ZBH",
@@ -13976,7 +13976,7 @@
    "partial": false,
    "earn": "2027-02-10",
    "earn_time": "",
-   "days_to_earn": 47
+   "days_to_earn": 46
   },
   {
    "t": "ZION",
@@ -13994,7 +13994,7 @@
    "partial": false,
    "earn": "2027-01-19",
    "earn_time": "",
-   "days_to_earn": 25
+   "days_to_earn": 24
   },
   {
    "t": "ZM",
@@ -14012,7 +14012,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "ZS",
@@ -14030,7 +14030,7 @@
    "partial": false,
    "earn": "2027-02-25",
    "earn_time": "",
-   "days_to_earn": 62
+   "days_to_earn": 61
   },
   {
    "t": "ZTS",
@@ -14048,7 +14048,7 @@
    "partial": false,
    "earn": "2027-02-11",
    "earn_time": "",
-   "days_to_earn": 48
+   "days_to_earn": 47
   }
  ]
 }
